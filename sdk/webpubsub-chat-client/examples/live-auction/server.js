@@ -24,6 +24,7 @@ app.get('/negotiate', async (req, res) => {
     return res.status(400).json({ error: 'userId is required' });
   }
   const token = await serviceClient.getClientAccessToken({ userId });
+  console.log(`${userId} logged in`);
   res.json({ url: token.url });
 });
 
