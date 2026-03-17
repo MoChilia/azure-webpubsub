@@ -1,0 +1,19 @@
+{
+  "name": "chat-simulation",
+  "version": "1.0.0",
+  "description": "Chat simulation demo for Azure Web PubSub Chat SDK",
+  "type": "module",
+  "scripts": {
+    "server": "node server.js",
+    "client": "node client.js"
+  },
+  "author": "Microsoft",
+  "license": "MIT",
+  "dependencies": {
+    "@azure/web-pubsub": "^1.2.0",
+    "@azure/web-pubsub-chat-client": "file:../../azure-web-pubsub-chat-client-v1.0.0-beta.1.tgz",
+    "@azure/web-pubsub-client": "1.0.5-beta.1",
+    "express": "^5.2.1"
+  },
+  "packageManager": "yarn@4.12.0"
+}
