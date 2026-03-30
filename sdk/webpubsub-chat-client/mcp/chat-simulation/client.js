@@ -55,7 +55,7 @@ async function main() {
     const room = await alice.createRoom('Project Planning', [bob.userId]);
     console.log(`  Room created!`);
     console.log(`    roomId:              ${room.roomId}`);
-    console.log(`    defaultConversation: ${room.defaultConversation}`);
+    console.log(`    defaultConversation: ${room.defaultConversationId}`);
 
     // --- Multi-person conversation ---
     console.log('\n--- Conversation begins ---');
@@ -90,7 +90,7 @@ async function main() {
     console.log('========================================');
     console.log(`  Hub:            chat`);
     console.log(`  Room ID:        ${room.roomId}`);
-    console.log(`  Conversation:   ${room.defaultConversation}`);
+    console.log(`  Conversation:   ${room.defaultConversationId}`);
     console.log(`  Users:          alice, bob, mike`);
     console.log('========================================');
     console.log('\nYou can now use the MCP tools in Copilot Chat:');
@@ -98,7 +98,7 @@ async function main() {
     console.log(`  - get_room("${room.roomId}")`);
     console.log(`  - get_room_members("${room.roomId}")`);
     console.log(`  - get_user("alice")`);
-    console.log(`  - query_messages("${room.defaultConversation}")`);
+    console.log(`  - query_messages("${room.defaultConversationId}")`);
     console.log('========================================\n');
 
     // --- Message history ---

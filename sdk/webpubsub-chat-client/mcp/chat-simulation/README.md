@@ -47,7 +47,7 @@ When the script finishes, it prints the room ID and conversation ID needed for M
 
 ## What the Simulation Does
 
-1. **Logs in three users** — Alice, Bob, and Mike (demonstrates two ways to create a `ChatClient`)
+1. **Logs in three users** — Alice, Bob, and Mike
 2. **Alice creates a "Project Planning" room** and invites Bob
 3. **Alice and Bob exchange messages** about Q3 roadmap planning
 4. **Alice adds Mike mid-conversation** — Mike joins and continues the discussion
